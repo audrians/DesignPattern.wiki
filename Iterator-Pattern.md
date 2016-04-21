@@ -8,7 +8,7 @@ This pattern is code implementation from Chapter 9 "Head First Design Patterns" 
 
 #####Module Pattern
 To solve the problem above, we can use several design pattern principles. They are:
-  1. Single Responsibility: a class should have only one reason to change. If we allowed the aggregrates implement their internal collection management and iteration methods, the class of aggregate will have more than one
+  1. **Single Responsibility**: a class should have only one reason to change. If we allowed the aggregrates implement their internal collection management and iteration methods, the class of aggregate will have more than one
   responsibility and it means more than one area of change. If the internal collection management changes in some way and it can change if the way we iterate changes. So, this principle will guide us to keep each class to
   a single responsibility.
 
