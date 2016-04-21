@@ -30,7 +30,7 @@ Welcome to the DesignPattern wiki!
   - [Command] (https://github.com/audrians/DesignPattern/wiki/Command-Pattern)
   - [Iterator] (https://github.com/audrians/DesignPattern/wiki/Iterator-Pattern)
   - [Observer] (https://github.com/audrians/DesignPattern/wiki/Observer-Pattern)
-  - [State] (https://github.com/audrians/DesignPattern/wiki/State-Pattern]
+  - [State] (https://github.com/audrians/DesignPattern/wiki/State-Pattern)
   - Visitor
   - Mediator
   - Memento
