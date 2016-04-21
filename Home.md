@@ -10,13 +10,13 @@ Welcome to the DesignPattern wiki!
 
 ######Pattern Categories
 
-1. Creational: involve object instantiation and all provide a way to decouple a client from the objects it needs to instantiate.
+1. **Creational**: involve object instantiation and all provide a way to decouple a client from the objects it needs to instantiate.
   - [Singleton] (https://github.com/audrians/DesignPattern/wiki/Singleton-Pattern)
   - [Factory Method] (https://github.com/audrians/DesignPattern/wiki/Factory-Pattern)
   - [Abstract Factory] (https://github.com/audrians/DesignPattern/wiki/Abstract-Factory-Pattern)
   - Builder
   - Prototype
-2. Structural: let us compose classes or objects into larger structures.
+2. **Structural**: let us compose classes or objects into larger structures.
   - [Decorator] (https://github.com/audrians/DesignPattern/wiki/Decorator-Pattern)
   - [Composite] (https://github.com/audrians/DesignPattern/wiki/Composite-Pattern)
   - [Proxy] (https://github.com/audrians/DesignPattern/wiki/Proxy-Pattern)
@@ -24,7 +24,7 @@ Welcome to the DesignPattern wiki!
   - [Adapter] (https://github.com/audrians/DesignPattern/wiki/Adapter-Pattern)
   - Flyweight
   - Bridge
-3. Behavioral: concerned with how classes and objects interact and distribute responsibility.
+3. **Behavioral**: concerned with how classes and objects interact and distribute responsibility.
   - [Strategy] (https://github.com/audrians/DesignPattern/wiki/Strategy-Pattern)
   - [Template Method] (https://github.com/audrians/DesignPattern/wiki/Template-Method-Pattern)
   - [Command] (https://github.com/audrians/DesignPattern/wiki/Command-Pattern)
