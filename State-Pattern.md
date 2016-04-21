@@ -3,7 +3,7 @@ This pattern is code implementation from Chapter 10 "Head First Design Patterns"
 #####Overview Problem on Book
 - There are a gumball machine that has several states and actions. States: No Quarter, Has Quarter, Gumbal Sold, and Out of Gumballs. Actions: insert quarter, eject quarter, turns crank, and dispense gumball.
 - Every action will show state of gumball machine. So, when implement all of action in gumball machine, it will implement as well state of ball in every action. This could make several duplicate code and code explosion with if statement.
-- Randomly, user can get 1 balls as winner after doing 2 game.
+- Randomly, user can get 1 balls as winner after doing 2 game (example of code).
 
 #####Module Pattern
 To solve the problem above, we can use a design pattern. It is State Pattern.
